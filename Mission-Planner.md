@@ -1,4 +1,4 @@
-The following steps allow for Mission Planner installation on Ubuntu 18.04 or above. It is important to note that there are some things that are not compatible (list below) - but it works for the most part.
+The following steps allow for Mission Planner installation on Ubuntu 18.04 or above. It is important to note that there are some small things that are not compatible - but it works for the most part.
 
 1. Install Dependencies
 ```
@@ -18,6 +18,3 @@ sudo apt install mono-complete
 ```
 mono MissionPlanner.exe
 ```
-
-
-
