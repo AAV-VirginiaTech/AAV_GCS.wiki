@@ -2,9 +2,7 @@ The following steps allow for Mission Planner installation on Ubuntu 18.04 or ab
 
 1. Install Dependencies
 
-`
-sudo apt install mono-runtime libmono-system-windows-forms4.0-cil libmono-system-core4.0-cil libmono-system-management4.0-cil libmono-system-xml-linq4.0-ci
-`
+`sudo apt install mono-runtime libmono-system-windows-forms4.0-cil libmono-system-core4.0-cil libmono-system-management4.0-cil libmono-system-xml-linq4.0-ci`
 
 2. Install Mono
 `sudo apt install mono-complete`
