@@ -1,1 +1,0 @@
-Documentation regarding the AAV Ubuntu-Based GCS.
