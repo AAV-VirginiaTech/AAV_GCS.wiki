@@ -1,4 +1,4 @@
-This repository includes all the files used in addition to the base AUVSI SUAS Interoperability System (Interop) for AAV's Ground Control Setup on Ubuntu. The base Interop documentation can be found [here](https://github.com/auvsi-suas/interop). The following programs must be installed:
+This repository includes all the files used in addition to the base AUVSI SUAS Interoperability System (Interop) for AAV's Ground Control Setup on **Ubuntu 20.04**. The setup provided in the following sections may not work with 18.04 or below! The base Interop documentation can be found [here](https://github.com/auvsi-suas/interop). The following programs must be installed:
 
 - [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 - [Docker Engine](https://docs.docker.com/engine/installation)
