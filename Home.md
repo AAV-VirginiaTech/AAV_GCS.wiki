@@ -1,4 +1,4 @@
-This repository includes all the files used in addition to the base AUVSI SUAS Interoperability System (Interop) for AAV's Ground Control Setup on **Ubuntu 20.04**. The setup provided in the following sections may not work with 18.04 or below! The base Interop documentation can be found [here](https://github.com/auvsi-suas/interop). The following programs must be installed:
+[hi](www)This repository includes all the files used in addition to the base AUVSI SUAS Interoperability System (Interop) for AAV's Ground Control Setup on **Ubuntu 20.04**. The setup provided in the following sections may not work with 18.04 or below! The base Interop documentation can be found [here](https://github.com/auvsi-suas/interop). The following programs must be installed:
 
 - [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 - [Docker Engine](https://docs.docker.com/engine/installation)
@@ -8,7 +8,7 @@ This repository includes all the files used in addition to the base AUVSI SUAS I
 
 ## Tips and Tricks
 
-- Don't Run Ubuntu in a Virtual Machine. This has caused issues in the past. Either {Dual Boot}[https://itsfoss.com/install-ubuntu-1404-dual-boot-mode-windows-8-81-uefi/] or Single Boot Ubuntu for usage.
+- Don't Run Ubuntu in a Virtual Machine. This has caused issues in the past. Either [Dual Boot](https://itsfoss.com/install-ubuntu-1404-dual-boot-mode-windows-8-81-uefi/) or Single Boot Ubuntu for usage.
 
 - When you receive Interop details at check-in (INTEROP_SERVER_IP, USERNAME, PASSWORD, etc.), copy the code lines from _3. Interop Integration_ and modify them to include the exact information. This will make server integration easier when at the flight line as you can copy-paste with ease.
 
