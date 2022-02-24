@@ -4,7 +4,7 @@ This repository includes all the files used in addition to the base AUVSI SUAS I
 - [Docker Engine](https://docs.docker.com/engine/installation)
 - [Docker Compose](https://docs.docker.com/compose/install/)
 - [Mavproxy](https://ardupilot.org/mavproxy/docs/getting_started/download_and_installation.html#)
-- [Mission Planner](https://github.com/AAV-VirginiaTech/Interop/wiki/1.-Mission-Planner)
+- [QGroundControl](https://docs.qgroundcontrol.com/master/en/getting_started/download_and_install.html)
 
 ## Tips and Tricks
 
