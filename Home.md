@@ -12,6 +12,6 @@ This repository includes all the files used in addition to the base AUVSI SUAS I
 
 - When you receive Interop details at check-in (INTEROP_SERVER_IP, USERNAME, PASSWORD, etc.), copy the code lines from _3. Interop Integration_ and modify them to include the exact information. This will make server integration easier when at the flight line as you can copy-paste with ease.
 
-- Max sure that all **altitude** values in the waypoint mission output as **absolute (MSL)**. This should be done automatically by the interop.py file.
+- Max sure that all **altitude** values for taget waypoints output as **absolute (MSL)**. This should be done automatically by the file generation script.
 
 - Keep This Document Updated!!!
