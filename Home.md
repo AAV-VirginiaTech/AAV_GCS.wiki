@@ -5,6 +5,7 @@ This repository includes all the files used in addition to the base AUVSI SUAS I
 - [Docker Compose](https://docs.docker.com/compose/install/)
 - [Mavproxy](https://ardupilot.org/mavproxy/docs/getting_started/download_and_installation.html#)
 - [QGroundControl](https://docs.qgroundcontrol.com/master/en/getting_started/download_and_install.html)
+- [Python 3](https://phoenixnap.com/kb/how-to-install-python-3-ubuntu)
 
 ## Tips and Tricks
 
